@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Brisa Marina</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Poppins', sans-serif; background: #f0fbff; color: #333; }
+
+    header {
+      background: linear-gradient(90deg, #00b4d8, #0077b6);
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .hero h2 { font-size: 3em; }
+
+    section { padding: 50px 20px; text-align: center; }
+
+    h2 { margin-bottom: 20px; color: #0077b6; }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .card:hover { transform: scale(1.05); }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card h3 { padding: 10px; }
+    .card p { padding-bottom: 15px; }
+
+    form input, form button {
+      padding: 10px;
+      margin: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    form button {
+      background: #00b4d8;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Brisa Marina 🌊</h1>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#menu">Menú</a>
+    <a href="#reservas">Reservas</a>
+    <a href="#acerca">Acerca de</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<section id="inicio" class="hero">
+  <h2>Sabor del mar en cada bocado</h2>
+  <p>Disfruta de una experiencia fresca, relajada y deliciosa</p>
+</section>
+
+<section id="menu">
+  <h2>Menú</h2>
+  <div class="menu-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d">
+      <h3>Ceviche</h3>
+      <p>$120</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1562967916-eb82221dfb92">
+      <h3>Tacos de camarón</h3>
+      <p>$140</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617196034183-421b4917c92d">
+      <h3>Filete de pescado</h3>
+      <p>$160</p>
+    </div>
+
+  </div>
+</section>
+
+<section id="reservas">
+  <h2>Reservas</h2>
+  <form>
+    <input type="text" placeholder="Nombre" required><br>
+    <input type="date" required><br>
+    <input type="time" required><br>
+    <button type="submit">Reservar</button>
+  </form>
+</section>
+
+<section id="acerca">
+  <h2>Acerca de</h2>
+  <p>Brisa Marina es un restaurante inspirado en la playa, donde combinamos ingredientes frescos con un ambiente relajado para que te sientas de vacaciones.</p>
+</section>
+
+<section id="contacto">
+  <h2>Contacto</h2>
+  <p>Email: contacto@brisamarina.com</p>
+  <p>Tel: 55 9876 5432</p>
+</section>
+
+<section>
+  <h2>Términos y Condiciones</h2>
+  <p>El uso del sitio implica la aceptación de nuestros términos.</p>
+
+  <h2>Política de Privacidad</h2>
+  <p>Protegemos tus datos personales.</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Brisa Marina | Experiencia playera 🌴</p>
+</footer>
+
+</body>
+</html>
